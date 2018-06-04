@@ -8,7 +8,8 @@ This was tested for a 64-bit Python installation on Windows Server 2012 but it s
 
 ## Compile with MinGW
 1. Install `libpython` (`conda install libpython` or `pip install libpython`)
-2. Run `python setup.py build_ext --compiler=mingw32` to verify it builds and double check it uses your installation of MinGW64. You can ignore the warnings but make sure it creates a directory called `build\lib.blah` with some `.pyd` files inside
+2. Clone this repository and move into its root directory (`glove-python`)
+3. Run `python setup.py build_ext --compiler=mingw32` to verify it builds and double check it uses your installation of MinGW64. You can ignore the warnings but make sure it creates a directory called `build\lib.blah` with some `.pyd` files inside
 
 ## Install
 Run `pip install .` to add the compiled libraries to your current environment
