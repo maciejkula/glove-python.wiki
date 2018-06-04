@@ -12,3 +12,17 @@ This was tested for a 64-bit Python installation on Windows Server 2012 but it s
 
 ## Install
 Run `pip install .` to add the compiled libraries to your current environment
+
+## Verify
+Running `pytest` should give the following output:
+```
+============================= test session starts =============================
+platform win32 -- Python 3.6.5, pytest-3.6.0, py-1.5.3, pluggy-0.6.0
+rootdir: E:\Carl\glove-python, inifile:
+collected 8 items
+
+tests\test_corpus.py ......                                              [ 75%]
+tests\test_glove.py ..                                                   [100%]
+
+========================== 8 passed in 5.36 seconds ===========================
+```
