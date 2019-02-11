@@ -1,5 +1,7 @@
 This was tested for a 64-bit Python installation on Windows Server 2012 but it should be similar for other modern Windows versions.
 
+# THE FOLLOWING IS ONLY COMPATIBLE WITH PYTHON VERSION 3.6 AND EARLIER
+
 ## Install mingw-w64
 1. Download mingw-w64. I used [this pre-built version](https://sourceforge.net/projects/mingwbuilds/files/host-windows/releases/4.8.1/64-bit/threads-posix/seh/).
 2. Unzip mingw-w64 to a directory with no spaces e.g. `C:\mingw64\`
